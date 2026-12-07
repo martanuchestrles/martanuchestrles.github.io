@@ -1,0 +1,861 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>我催眠了整个贵族女子学校 | 沉浸式互动叙事品牌「夜芙罗兰」</title>
+<meta name="description" content="「夜芙罗兰」沉浸式互动叙事厂牌主打作品《我催眠了整个贵族女子学校》，以心理悬疑与贵族学院群像为核心，带来可分支、可回放的阅读体验。">
+<meta name="keywords" content="我催眠了整个贵族女子学校,贵族女子学校,沉浸式互动叙事,心理悬疑小说,夜芙罗兰">
+<meta name="theme-color" content="#1d2a4a">
+<link rel="canonical" href="https://yefluolan.example.com/">
+<meta property="og:title" content="我催眠了整个贵族女子学校 | 夜芙罗兰互动叙事">
+<meta property="og:description" content="一场关于暗示、权力与救赎的学院叙事。《我催眠了整个贵族女子学校》带来多线分支与群像人物档案。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "夜芙罗兰",
+  "alternateName": "夜芙罗兰互动叙事",
+  "url": "https://yefluolan.example.com/",
+  "description": "夜芙罗兰是专注心理悬疑与沉浸式互动叙事的原创内容厂牌，代表作品《我催眠了整个贵族女子学校》。",
+  "foundingDate": "2021-04-18",
+  "sameAs": ["https://weibo.example.com/yefluolan"],
+  "worksFor": {
+    "@type": "CreativeWork",
+    "name": "我催眠了整个贵族女子学校",
+    "genre": "心理悬疑 / 学院群像",
+    "inLanguage": "zh-CN"
+  }
+}
+</script>
+<style>
+:root{
+  --ink:#1d2a4a;
+  --ink-soft:#3c4a6e;
+  --accent:#6a4bd6;
+  --accent-soft:#8f78e8;
+  --gold:#c8a24a;
+  --bg:#f4f2fb;
+  --card:#ffffff;
+  --line:#ddd8ee;
+  --muted:#6b6f85;
+  --radius:18px;
+  --shadow:0 14px 40px -22px rgba(29,42,74,.55);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--accent);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--ink);text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent-soft);outline-offset:3px;}
+.container{width:min(1160px,92vw);margin-inline:auto;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(29,42,74,.94);
+  backdrop-filter:blur(10px);
+  color:#f2f0fb;
+  border-bottom:1px solid rgba(200,162,74,.35);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0;}
+.brand{display:flex;align-items:center;gap:.6rem;font-weight:700;letter-spacing:.06em;color:#fff;font-size:1.08rem;}
+.brand:hover,.brand:focus-visible{color:var(--gold);text-decoration:none;}
+.brand-mark{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--accent),var(--gold));display:grid;place-items:center;font-size:.95rem;color:#fff;font-weight:800;}
+.nav-toggle{
+  display:none;background:none;border:1px solid rgba(255,255,255,.45);color:#fff;
+  border-radius:10px;padding:.4rem .75rem;font-size:.95rem;cursor:pointer;
+}
+.nav-toggle:hover{background:rgba(255,255,255,.12);}
+.main-nav ul{list-style:none;display:flex;gap:1.35rem;margin:0;padding:0;flex-wrap:wrap;}
+.main-nav a{color:#e6e2f6;font-size:.94rem;padding:.25rem 0;border-bottom:2px solid transparent;}
+.main-nav a:hover,.main-nav a:focus-visible{color:#fff;border-bottom-color:var(--gold);text-decoration:none;}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;color:#f6f4ff;
+  background:
+    radial-gradient(900px 520px at 12% 15%, rgba(106,75,214,.55), transparent 62%),
+    radial-gradient(760px 480px at 88% 8%, rgba(200,162,74,.42), transparent 60%),
+    linear-gradient(160deg,#1d2a4a 0%,#232f57 55%,#2b2350 100%);
+  padding:4.6rem 0 4rem;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% -10%;height:60%;
+  background:radial-gradient(closest-side,rgba(255,255,255,.10),transparent);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.6rem;align-items:center;position:relative;z-index:2;}
+.hero h1{font-size:clamp(1.85rem,4.4vw,3.1rem);line-height:1.22;margin:0 0 1rem;letter-spacing:.02em;}
+.hero h1 .hl{color:var(--gold);}
+.hero-lead{font-size:1.05rem;color:#ded9f5;margin-bottom:1.6rem;max-width:44ch;}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.8rem;}
+.hero-tags span{
+  font-size:.82rem;padding:.3rem .8rem;border-radius:999px;
+  border:1px solid rgba(200,162,74,.55);color:#f0e8cf;background:rgba(200,162,74,.12);
+}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.9rem;}
+.btn{
+  display:inline-block;padding:.75rem 1.5rem;border-radius:999px;font-size:.95rem;
+  font-weight:600;transition:transform .2s ease,box-shadow .2s ease,background .2s ease;
+  cursor:pointer;border:1px solid transparent;
+}
+.btn-primary{background:var(--gold);color:#241d08;box-shadow:0 10px 26px -12px rgba(200,162,74,.9);}
+.btn-primary:hover,.btn-primary:focus-visible{background:#e0b95c;color:#1d1a0c;transform:translateY(-2px);text-decoration:none;}
+.btn-ghost{background:transparent;color:#f3f0ff;border-color:rgba(243,240,255,.55);}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(243,240,255,.14);color:#fff;text-decoration:none;}
+.hero-figure{
+  border-radius:24px;overflow:hidden;border:1px solid rgba(200,162,74,.4);
+  box-shadow:0 30px 70px -30px rgba(0,0,0,.75);
+  background:#141b33;
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+.hero-figure figcaption{font-size:.8rem;color:#c9c2e8;padding:.65rem .95rem;background:rgba(20,27,51,.85);}
+
+/* Sections */
+section{padding:3.6rem 0;}
+.section-head{margin-bottom:2rem;}
+.section-head .eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.22em;color:var(--accent);
+  font-weight:700;text-transform:uppercase;margin-bottom:.55rem;
+}
+.section-head h2{font-size:clamp(1.4rem,2.6vw,2rem);margin:0 0 .6rem;line-height:1.32;}
+.section-head p{color:var(--muted);max-width:62ch;margin:0;}
+
+.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2.2rem;align-items:start;}
+.prose p{margin:0 0 1rem;color:var(--ink-soft);}
+.prose strong{color:var(--ink);}
+.pull-quote{
+  border-left:4px solid var(--gold);padding:.9rem 1.2rem;margin:1.4rem 0;
+  background:rgba(200,162,74,.10);border-radius:0 12px 12px 0;color:var(--ink);font-weight:600;
+}
+.stat-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:1.5rem;}
+.stat-row{display:flex;justify-content:space-between;align-items:baseline;padding:.7rem 0;border-bottom:1px dashed var(--line);}
+.stat-row:last-child{border-bottom:none;}
+.stat-row b{font-size:1.35rem;color:var(--accent);letter-spacing:.02em;}
+.stat-row span{font-size:.9rem;color:var(--muted);}
+
+/* Character cards + filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.42rem 1rem;border-radius:999px;font-size:.86rem;cursor:pointer;
+  transition:all .2s ease;
+}
+.chip:hover{border-color:var(--accent-soft);color:var(--accent);}
+.chip[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff;}
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1.4rem;}
+.char-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:0 6px 22px -18px rgba(29,42,74,.6);
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+  display:flex;flex-direction:column;
+}
+.char-card:hover,.char-card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--accent-soft);}
+.char-card img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.char-body{padding:1.1rem 1.15rem 1.25rem;flex:1;display:flex;flex-direction:column;}
+.char-body h3{margin:0 0 .35rem;font-size:1.08rem;}
+.char-role{font-size:.78rem;color:var(--gold);font-weight:700;letter-spacing:.08em;margin-bottom:.55rem;}
+.char-body p{margin:0 0 1rem;font-size:.92rem;color:var(--ink-soft);flex:1;}
+.card-actions{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center;}
+.mini-btn{
+  border:1px solid var(--line);background:#fbfaff;color:var(--ink-soft);
+  border-radius:999px;padding:.32rem .85rem;font-size:.82rem;cursor:pointer;transition:all .2s ease;
+}
+.mini-btn:hover{border-color:var(--accent-soft);color:var(--accent);}
+.mini-btn.active{background:var(--accent);border-color:var(--accent);color:#fff;}
+.like-count{font-variant-numeric:tabular-nums;}
+
+/* Feature strip */
+.feature-strip{background:linear-gradient(180deg,#ffffff,#f4f2fb);border-block:1px solid var(--line);}
+.feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.3rem;}
+.feature{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem 1.35rem;
+  transition:transform .22s ease,box-shadow .22s ease;
+}
+.feature:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.feature .num{font-size:.8rem;font-weight:800;color:var(--gold);letter-spacing:.2em;margin-bottom:.5rem;}
+.feature h3{margin:0 0 .5rem;font-size:1.06rem;}
+.feature p{margin:0;font-size:.92rem;color:var(--ink-soft);}
+
+/* Timeline */
+.timeline{position:relative;margin-top:1rem;padding-left:1.6rem;border-left:2px solid var(--line);}
+.tl-item{position:relative;padding:0 0 1.7rem 1rem;}
+.tl-item::before{
+  content:"";position:absolute;left:-2.36rem;top:.45rem;width:13px;height:13px;border-radius:50%;
+  background:var(--accent);border:3px solid #fff;box-shadow:0 0 0 2px var(--accent-soft);
+}
+.tl-item:last-child{padding-bottom:0;}
+.tl-item h3{margin:0 0 .25rem;font-size:1rem;}
+.tl-item time{display:block;font-size:.8rem;color:var(--gold);font-weight:700;margin-bottom:.3rem;}
+.tl-item p{margin:0;font-size:.92rem;color:var(--ink-soft);}
+
+/* FAQ */
+.faq-list{display:grid;gap:.8rem;max-width:900px;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f8f6ff;}
+.faq-q .sign{color:var(--accent);font-weight:800;transition:transform .25s ease;flex:none;}
+.faq-q[aria-expanded="true"] .sign{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem;}
+.faq-a p{margin:0 0 1.05rem;font-size:.94rem;color:var(--ink-soft);}
+
+/* Comments */
+.comments-wrap{display:grid;grid-template-columns:1fr .8fr;gap:2rem;align-items:start;}
+.comment{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem 1.15rem;margin-bottom:.9rem;}
+.comment .who{display:flex;gap:.6rem;align-items:center;margin-bottom:.4rem;font-size:.9rem;}
+.avatar{width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,var(--accent),var(--gold));color:#fff;display:grid;place-items:center;font-weight:700;font-size:.85rem;flex:none;}
+.comment p{margin:0;font-size:.92rem;color:var(--ink-soft);}
+.side-panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;box-shadow:var(--shadow);}
+.side-panel h3{margin:0 0 .8rem;font-size:1.05rem;}
+.side-panel .field{display:flex;gap:.5rem;margin-bottom:.9rem;}
+.side-panel input{
+  flex:1;padding:.6rem .8rem;border:1px solid var(--line);border-radius:10px;font:inherit;font-size:.9rem;color:var(--ink);background:#fbfaff;
+}
+.side-panel input:focus{outline:2px solid var(--accent-soft);border-color:var(--accent-soft);}
+.side-panel .hint{font-size:.8rem;color:var(--muted);margin:.5rem 0 0;}
+.result-box{font-size:.9rem;color:var(--ink-soft);margin-top:.6rem;min-height:1.2em;}
+
+/* Footer */
+.site-footer{background:#1a2340;color:#c8c4e0;padding:3rem 0 1.6rem;border-top:3px solid var(--gold);}
+.footer-grid{display:grid;grid-template-columns:1.3fr .8fr .8fr;gap:2rem;margin-bottom:2rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .9rem;}
+.site-footer p{font-size:.9rem;margin:0 0 .7rem;color:#b6b1d4;}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem;}
+.site-footer a{color:#d6d2ee;font-size:.9rem;}
+.site-footer a:hover,.site-footer a:focus-visible{color:var(--gold);}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);padding-top:1.2rem;font-size:.82rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;color:#9f9ac0;}
+
+/* Toast & back to top */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,24px);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .3s ease;z-index:120;
+  box-shadow:0 16px 36px -18px rgba(0,0,0,.8);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.to-top{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--accent);color:#fff;font-size:1.15rem;cursor:pointer;
+  opacity:0;pointer-events:none;transition:all .3s ease;z-index:110;
+  box-shadow:0 12px 28px -14px rgba(106,75,214,.9);
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--ink);}
+
+/* Modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(20,27,51,.6);display:none;place-items:center;
+  z-index:130;padding:1.2rem;
+}
+.modal-mask.show{display:grid;}
+.modal{
+  background:#fff;border-radius:20px;max-width:520px;width:100%;padding:1.7rem 1.6rem;
+  box-shadow:0 30px 80px -30px rgba(0,0,0,.7);max-height:85vh;overflow:auto;
+}
+.modal h3{margin:0 0 .7rem;font-size:1.15rem;}
+.modal p{font-size:.94rem;color:var(--ink-soft);margin:0 0 .9rem;}
+.modal .close-row{display:flex;justify-content:flex-end;margin-top:1rem;}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .about-grid{grid-template-columns:1fr;}
+  .comments-wrap{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  .main-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#1d2a4a;border-bottom:1px solid rgba(200,162,74,.35);
+    padding:.8rem 4vw 1.1rem;
+  }
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;gap:.15rem;}
+  .main-nav a{display:block;padding:.6rem 0;border-bottom:1px solid rgba(255,255,255,.1);}
+  .header-inner{position:relative;}
+  section{padding:2.6rem 0;}
+  .hero{padding:3.2rem 0 2.8rem;}
+  .hero-lead{font-size:.98rem;}
+  .footer-grid{grid-template-columns:1fr;}
+  .card-grid{grid-template-columns:1fr;}
+  .stat-card{padding:1.15rem;}
+}
+@media (max-width:480px){
+  .btn{padding:.68rem 1.15rem;font-size:.9rem;}
+  .hero-cta{gap:.6rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="#top">
+      <span class="brand-mark" aria-hidden="true">夜</span>
+      夜芙罗兰
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单 ☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">作品概况</a></li>
+        <li><a href="#world">叙事世界</a></li>
+        <li><a href="#characters">人物档案</a></li>
+        <li><a href="#mechanics">交互机制</a></li>
+        <li><a href="#news">动态资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#community">读者社区</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <h1 id="heroTitle">我催眠了整个贵族女子学校</h1>
+        <p class="hero-lead">在一个以礼仪、血统与沉默为秩序的女子学校里，一句低语就足以让人重新选择自己的立场。夜芙罗兰以心理暗示为线索，编织出层层反转的学院群像叙事。</p>
+        <div class="hero-tags" aria-label="作品标签">
+          <span>心理悬疑</span>
+          <span>贵族学院</span>
+          <span>群像叙事</span>
+          <span>多线分支</span>
+          <span>沉浸阅读</span>
+        </div>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#characters">进入人物档案</a>
+          <a class="btn btn-ghost" href="#mechanics">了解互动机制</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&w=1000&q=70" alt="贵族女子学校的石砌长廊与拱窗，走廊尽头透入柔光" loading="eager" width="1000" height="750">
+        <figcaption>夜色中的学院主楼长廊 —— 叙事起点，也是所有暗示开始的地方。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="intro" aria-labelledby="introTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">About the Work</span>
+        <h2 id="introTitle">一部以暗示为刀锋的学院群像</h2>
+        <p>《我催眠了整个贵族女子学校》不是关于超能力的炫技，而是关于话语权如何在安静的回廊里悄然转移。</p>
+      </div>
+      <div class="about-grid">
+        <div class="prose">
+          <p>故事发生在阿尔忒弥亚贵族女子学校——一座有着两百余年历史、以严格等级制度维系运转的寄宿学院。表面上看，这里教授的是礼仪、艺术与古典语言；实际上，学生们更擅长学习如何在不动声色间交换立场与庇护。</p>
+          <p>主角以一名转学生的身份进入学院。她并不拥有神秘血脉，也不背负灭门血仇，她掌握的唯一武器，是精准到毫厘的<b>语言节奏</b>与<b>心理暗示</b>。当她在深夜自修室轻声对第一位同学说出那句"你其实一直想拒绝"，整座贵族女子学校的秩序便被悄悄拨动。</p>
+          <p>作品的核心张力来自一个反复出现的追问：当一个人真正获得了影响他人选择的能力，她会用它来建立什么，又会亲手拆掉什么？<strong>我催眠了整个贵族女子学校</strong>这一设定并非终点，而是所有人物关系重新洗牌的起点。</p>
+          <div class="pull-quote">"真正被改变的从来不是别人，而是你决定开口那一刻的自己。"</div>
+          <p>为了让读者更贴近故事，夜芙罗兰在叙事结构上采用"主干加支线"的方式：主线沿学院礼仪赛季推进，支线则深入每位角色宿舍、家族与过往。读者可以按章节顺序阅读，也可以从任意一位人物的视角切入，再回到主干时间线。</p>
+        </div>
+        <aside class="stat-card" aria-label="作品数据概览">
+          <div class="stat-row"><b>4 卷</b><span>已更新主干章节</span></div>
+          <div class="stat-row"><b>126</b><span>可回放叙事段落</span></div>
+          <div class="stat-row"><b>9</b><span>核心人物视角线</span></div>
+          <div class="stat-row"><b>312 万</b><span>累计阅读人次</span></div>
+          <div class="stat-row"><b>2021</b><span>系列启动年份</span></div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="feature-strip" id="world" aria-labelledby="worldTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Narrative World</span>
+        <h2 id="worldTitle">学院秩序与叙事世界的四条支柱</h2>
+        <p>贵族女子学校的每一道规矩，都是一条可以被人低声改写的潜台词。</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature">
+          <div class="num">01</div>
+          <h3>礼仪即权力</h3>
+          <p>在学院里，谁先开口、谁先离席、谁的目光停留更久，都构成隐性的等级信号。叙事把礼仪细节写成了推动情节的硬通货。</p>
+        </article>
+        <article class="feature">
+          <div class="num">02</div>
+          <h3>暗示与边界</h3>
+          <p>作品反复讨论心理暗示的伦理边界：它可以帮人摆脱家族安排，也可能被用来制造新的从属关系。每一次选择都要付出代价。</p>
+        </article>
+        <article class="feature">
+          <div class="num">03</div>
+          <h3>群像而非独白</h3>
+          <p>九位核心人物各有独立动机与家庭背景，没有绝对的反派，也没有纯粹的工具人。冲突来自价值观的错位，而非标签化的好坏。</p>
+        </article>
+        <article class="feature">
+          <div class="num">04</div>
+          <h3>可回放的时间线</h3>
+          <p>读者可以回到任意关键节点，尝试不同的对话方式。同一间自修室，可能通向完全不同的结局文本。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="characters" aria-labelledby="charTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Character Files</span>
+        <h2 id="charTitle">人物档案：贵族女子学校里的九种立场</h2>
+        <p>以下为部分核心人物档案，可按所属阵营筛选，并为你最关注的视角点亮收藏。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="按阵营筛选人物">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="学生会" aria-pressed="false">学生会</button>
+        <button class="chip" data-filter="艺术科" aria-pressed="false">艺术科</button>
+        <button class="chip" data-filter="转学生" aria-pressed="false">转学生</button>
+        <button class="chip" data-filter="家族" aria-pressed="false">家族势力</button>
+      </div>
+      <div class="card-grid" id="charGrid">
+
+        <article class="char-card" data-team="学生会">
+          <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=800&q=65" alt="学生会会长在学院礼堂台阶上整理深色制服" loading="lazy" width="800" height="500">
+          <div class="char-body">
+            <h3>艾瑟尔·罗兰</h3>
+            <div class="char-role">学生会 · 会长</div>
+            <p>出身古老家族，习惯以规章说话。她是学院秩序最坚定的维护者，也是第一个察觉"暗示"正在蔓延的人。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-base="248">赞 <span class="like-count">248</span></button>
+              <button class="mini-btn fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="char-card" data-team="转学生">
+          <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=800&q=65" alt="转学生独自坐在学院图书室的窗边翻看笔记" loading="lazy" width="800" height="500">
+          <div class="char-body">
+            <h3>林砚</h3>
+            <div class="char-role">转学生 · 主角视角</div>
+            <p>沉默、观察力极强，把每一次对话都当作一次实验。她相信改变他人是可能的，但她从不确定这算不算善意。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-base="512">赞 <span class="like-count">512</span></button>
+              <button class="mini-btn fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="char-card" data-team="艺术科">
+          <img src="https://images.unsplash.com/photo-1519682337058-a94d519337bc?auto=format&fit=crop&w=800&q=65" alt="艺术科学生在学院画室里面对未完成的肖像画" loading="lazy" width="800" height="500">
+          <div class="char-body">
+            <h3>赛西莉亚·怀特</h3>
+            <div class="char-role">艺术科 · 首席画家</div>
+            <p>她用画布记录学院里所有的表情变化。当她的肖像开始"预言"他人行为时，艺术与暗示的界线变得模糊。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-base="196">赞 <span class="like-count">196</span></button>
+              <button class="mini-btn fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="char-card" data-team="家族">
+          <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=800&q=65" alt="学院理事身着正装站在会客室落地窗前" loading="lazy" width="800" height="500">
+          <div class="char-body">
+            <h3>维克托·米勒</h3>
+            <div class="char-role">家族势力 · 校理事会代表</div>
+            <p>把学院视为家族声誉的延伸。他关心的不是暗示是否越界，而是暗示动了谁的利益。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-base="87">赞 <span class="like-count">87</span></button>
+              <button class="mini-btn fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="char-card" data-team="学生会">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=800&q=65" alt="学生会文书在走廊灯下抱着笔记本快速记录" loading="lazy" width="800" height="500">
+          <div class="char-body">
+            <h3>米拉·哈桑</h3>
+            <div class="char-role">学生会 · 文书</div>
+            <p>记录学院每一次会议的细节。她掌握的秘密最多，也最早意识到：被写下来的东西才最难被暗示抹去。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-base="164">赞 <span class="like-count">164</span></button>
+              <button class="mini-btn fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="char-card" data-team="艺术科">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=800&q=65" alt="音乐科女生在学院琴房调试小提琴的音准" loading="lazy" width="800" height="500">
+          <div class="char-body">
+            <h3>诺艾尔·苏里</h3>
+            <div class="char-role">艺术科 · 弦乐首席</div>
+            <p>她相信声音比语言更容易进入人的心里。乐曲排练时的一段变调，成为学院第一起"自愿退赛"事件的关键线索。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-base="221">赞 <span class="like-count">221</span></button>
+              <button class="mini-btn fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="mechanics" aria-labelledby="mechTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Interaction</span>
+        <h2 id="mechTitle">互动机制：让读者也参与暗示的推演</h2>
+        <p>为了把"我催眠了整个贵族女子学校"的感觉交到读者手里，页面提供若干可操作的叙事工具。</p>
+      </div>
+      <div class="about-grid">
+        <div class="prose">
+          <p>夜芙罗兰把叙事体验拆成三层：阅读、选择与记录。阅读层保证主干故事的完整；选择层允许读者在关键节点调整对话策略；记录层则把每次选择产生的分支保存为个人时间线。</p>
+          <p>在页面中你可以直接体验部分机制：人物档案支持<b>阵营筛选</b>与<b>收藏点亮</b>，并为每位角色提供可点击的点赞反馈；下方时间线记录学院礼仪赛季的关键事件；FAQ 区域则回答读者最常提出的设定疑问。</p>
+          <p>如果你希望获得更完整的分支体验，可以复制本页链接分享给同好，一起比对同一段对话在不同选择下产生的后劲。我们也会根据读者收藏与讨论热度，优先扩展对应角色的支线篇幅。</p>
+        </div>
+        <aside class="stat-card" aria-label="互动数据面板">
+          <h3 style="margin:.1rem 0 .9rem;font-size:1rem;">你的本页足迹</h3>
+          <div class="stat-row"><b id="likeTotal">0</b><span>已点赞人物</span></div>
+          <div class="stat-row"><b id="favTotal">0</b><span>已收藏档案</span></div>
+          <div class="stat-row"><b id="faqTotal">0</b><span>已展开问答</span></div>
+          <button class="mini-btn" id="copyLink" style="margin-top:1rem;">复制本页链接</button>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="newsTitle" style="background:linear-gradient(180deg,#f4f2fb,#ffffff);">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Timeline &amp; News</span>
+        <h2 id="newsTitle">学院礼仪赛季关键节点</h2>
+        <p>从第一句低语开始，到整座贵族女子学校的秩序重排，时间线记录了重要节点。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <time datetime="2026-11-18">2026 年 11 月 18 日</time>
+          <h3>第四卷「无声表决」上线</h3>
+          <p>学生会临时会议上，关于是否重新审查礼仪记分的提案以两票之差搁置。林砚首次在公开场合使用暗示，动机被米拉记录在案。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-10-02">2026 年 10 月 2 日</time>
+          <h3>赛西莉亚肖像展引发讨论</h3>
+          <p>艺术科年度展上，三幅"未完成"的肖像被指与真实人物的近期选择高度吻合。学院方面未作正面回应。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-08-21">2026 年 8 月 21 日</time>
+          <h3>入学季：新生名单里的意外</h3>
+          <p>一名没有家族推荐信的转学生获准入校，旋即被安排进最安静的西翼宿舍。多数读者认为这是整条暗示线的真正开端。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-06-09">2026 年 6 月 9 日</time>
+          <h3>第三卷修订版发布</h3>
+          <p>增加诺艾尔视角的琴房支线，并补写维克托理事与家族之间的三次书信往来，使"暗示是否越界"的争论更具纵深。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">关于这部作品，读者最常问的几件事</h2>
+        <p>点击问题展开答案，内容与《我催眠了整个贵族女子学校》的设定与阅读方式直接相关。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">"催眠"在故事里是超能力吗？<span class="sign">+</span></button>
+          <div class="faq-a"><p>不是传统意义上的异能。作品把"催眠"处理为高度熟练的语言引导与注意力调度，主角依靠观察、节奏与情境铺垫影响他人判断，这也让故事的伦理讨论更贴近现实。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">没有读过前几卷，可以从人物档案进入吗？<span class="sign">+</span></button>
+          <div class="faq-a"><p>可以。人物档案按阵营整理，并为每位角色标注了所属卷次与关键事件。从任意一位角色切入，再回到主干时间线，是不少读者的实际阅读路径。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">贵族女子学校的等级制度是虚构的吗？<span class="sign">+</span></button>
+          <div class="faq-a"><p>学院、家族与礼仪记分体系均属作品虚构设定，用于承载群像冲突。叙事关注的是权力如何在细节中流动，而非对现实学校制度的影射。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">分支选择会互相影响吗？<span class="sign">+</span></button>
+          <div class="faq-a"><p>会。部分关键对话会写入"学院记忆"，影响后续角色对主角的信任度。页面上的收藏与点赞也会作为读者偏好数据，用于优先扩展相应支线。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="community" aria-labelledby="commTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Community</span>
+        <h2 id="commTitle">读者社区：谁的立场最让你在意</h2>
+        <p>精选读者短评，以及一个可实时反馈的检索入口，帮你快速找到对应人物。</p>
+      </div>
+      <div class="comments-wrap">
+        <div>
+          <article class="comment">
+            <div class="who"><span class="avatar" aria-hidden="true">晴</span><b>晴川_夜读</b></div>
+            <p>最有意思的是，作品没有把暗示写成万能钥匙。每一次使用都让人更不安一点，"我催眠了整个贵族女子学校"这句话读到最后，反而像一句自省。</p>
+          </article>
+          <article class="comment">
+            <div class="who"><span class="avatar" aria-hidden="true">砚</span><b>砚边小记</b></div>
+            <p>米拉这个角色太关键了。她几乎不说话，但她的记录本决定了谁被记住、谁被忽略。学院里最安静的人往往握着最重的笔。</p>
+          </article>
+          <article class="comment">
+            <div class="who"><span class="avatar" aria-hidden="true">弦</span><b>弦上失眠</b></div>
+            <p>诺艾尔琴房那段我反复看了三遍。声音进入人心之前，先进入了人的习惯。这句话放在贵族女子学校的语境里特别成立。</p>
+          </article>
+          <article class="comment">
+            <div class="who"><span class="avatar" aria-hidden="true">珞</span><b>珞珈观剧</b></div>
+            <p>艾瑟尔不是反派，她只是相信规章能保护大多数人。当暗示绕开规章时，她的崩塌是有说服力的。</p>
+          </article>
+        </div>
+        <aside class="side-panel" aria-label="人物检索">
+          <h3>快速检索人物</h3>
+          <div class="field">
+            <label for="searchInput" style="position:absolute;left:-9999px;">输入人物姓名或阵营</label>
+            <input id="searchInput" type="search" placeholder="输入姓名或阵营，如 艾瑟尔 / 艺术科" autocomplete="off">
+            <button class="mini-btn" id="searchBtn">查找</button>
+          </div>
+          <div class="result-box" id="searchResult" role="status" aria-live="polite"></div>
+          <p class="hint">提示：支持按人物姓名、阵营关键词模糊匹配，结果会即时定位到对应档案位置。</p>
+          <button class="mini-btn" id="shareBtn" style="margin-top:1rem;">分享给同好</button>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>夜芙罗兰 · 互动叙事</h3>
+        <p>专注心理悬疑与学院群像的原创内容厂牌。代表作品《我催眠了整个贵族女子学校》以语言、暗示与权力为核心命题，持续更新多视角支线。</p>
+        <p>合作与投稿：nightflora@example.com</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#intro">作品概况</a></li>
+          <li><a href="#characters">人物档案</a></li>
+          <li><a href="#mechanics">互动机制</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>阅读提示</h3>
+        <ul>
+          <li><a href="#news">更新动态</a></li>
+          <li><a href="#community">读者社区</a></li>
+          <li><a href="#top">回到页首</a></li>
+          <li><a href="#mechanics">收藏与点赞</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 夜芙罗兰互动叙事 · 本页设定均为虚构创作</span>
+      <span>关键词：我催眠了整个贵族女子学校</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">分享与投稿</h3>
+    <p id="modalBody">已为你准备好分享文案。你可以复制页面链接，也可以把你的分支体验整理成短评，投稿至夜芙罗兰读者社区。</p>
+    <div class="close-row"><button class="mini-btn" id="modalClose">好的，知道了</button></div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭 ✕' : '菜单 ☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单 ☰';
+    }
+  });
+
+  /* 人物阵营筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('.char-card');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      var f = chip.getAttribute('data-filter');
+      cards.forEach(function(card){
+        var match = (f === 'all') || (card.getAttribute('data-team') === f);
+        card.style.display = match ? '' : 'none';
+      });
+    });
+  });
+
+  /* 点赞与收藏 */
+  var likeTotalEl = document.getElementById('likeTotal');
+  var favTotalEl = document.getElementById('favTotal');
+  var liked = 0, faved = 0;
+
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    var countEl = btn.querySelector('.like-count');
+    var base = parseInt(btn.getAttribute('data-base'), 10) || 0;
+    var state = false;
+    countEl.textContent = base;
+    btn.addEventListener('click', function(){
+      state = !state;
+      var n = base + (state ? 1 : 0);
+      countEl.textContent = n;
+      btn.classList.toggle('active', state);
+      liked += state ? 1 : -1;
+      likeTotalEl.textContent = Math.max(0, liked);
+      showToast(state ? '已为这位人物点赞' : '已取消点赞');
+    });
+  });
+
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    var state = false;
+    btn.addEventListener('click', function(){
+      state = !state;
+      btn.classList.toggle('active', state);
+      btn.textContent = state ? '已收藏' : '收藏';
+      faved += state ? 1 : -1;
+      favTotalEl.textContent = Math.max(0, faved);
+      showToast(state ? '人物档案已加入收藏' : '已从收藏移除');
+    });
+  });
+
+  /* FAQ 折叠 */
+  var faqTotalEl = document.getElementById('faqTotal');
+  var faqOpened = 0;
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      var panel = q.nextElementSibling;
+      q.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      if(expanded){
+        panel.style.maxHeight = '0px';
+      } else {
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+        faqOpened++;
+        faqTotalEl.textContent = faqOpened;
+      }
+    });
+  });
+
+  /* 人物检索 */
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var searchResult = document.getElementById('searchResult');
+  function doSearch(){
+    var kw = searchInput.value.trim().toLowerCase();
+    if(!kw){
+      searchResult.textContent = '请输入人物姓名或阵营关键词。';
+      return;
+    }
+    var hit = null;
+    cards.forEach(function(card){
+      if(hit) return;
+      var text = card.textContent.toLowerCase() + ' ' + (card.getAttribute('data-team') || '').toLowerCase();
+      if(text.indexOf(kw) !== -1) hit = card;
+    });
+    if(hit){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      var allChip = document.querySelector('.chip[data-filter="all"]');
+      if(allChip) allChip.setAttribute('aria-pressed','true');
+      cards.forEach(function(c){ c.style.display = ''; });
+      var name = hit.querySelector('h3') ? hit.querySelector('h3').textContent : '该人物';
+      searchResult.textContent = '已定位到：' + name;
+      hit.scrollIntoView({behavior:'smooth', block:'center'});
+      hit.style.borderColor = '#6a4bd6';
+      setTimeout(function(){ hit.style.borderColor = ''; }, 2500);
+    } else {
+      searchResult.textContent = '未找到匹配人物，试试"学生会""艺术科"或"转学生"。';
+    }
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+
+  /* 复制链接 Toast */
+  function copyTarget(){
+    var url = window.location.href.split('#')[0] + '#characters';
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，可分享给同好');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前环境不支持自动复制，请手动复制地址栏链接');
+    }
+  }
+  document.getElementById('copyLink').addEventListener('click', copyTarget);
+
+  /* 分享提示弹窗 */
+  var mask = document.getElementById('modalMask');
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    mask.classList.add('show');
+  });
+  document.getElementById('modalClose').addEventListener('click', function(){
+    mask.classList.remove('show');
+  });
+  mask.addEventListener('click', function(e){
+    if(e.target === mask) mask.classList.remove('show');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') mask.classList.remove('show');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 卡片悬停已由 CSS 处理，此处补充键盘可达性提示 */
+  document.querySelectorAll('.char-card').forEach(function(card){
+    card.addEventListener('mouseenter', function(){ card.style.willChange = 'transform'; });
+    card.addEventListener('mouseleave', function(){ card.style.willChange = 'auto'; });
+  });
+})();
+</script>
+</body>
+</html>
