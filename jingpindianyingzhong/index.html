@@ -1,0 +1,983 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>精品电影中文字幕_中文字幕下载与字幕组推荐_高清电影字幕资源</title>
+<meta name="description" content="精品电影中文字幕站，汇聚高分精品电影中文字幕下载、字幕组精选字幕与中英双语字幕推荐，帮助影迷看懂每一部好电影。">
+<meta name="keywords" content="精品电影中文字幕,中文字幕下载,字幕组,高清电影字幕,中英双语字幕">
+<meta property="og:title" content="精品电影中文字幕_中文字幕下载与字幕组推荐">
+<meta property="og:description" content="精选高分精品电影中文字幕，涵盖中英双语字幕、时间轴校对与字幕组推荐。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#111820;
+  --ink-2:#1d2836;
+  --paper:#f4f7fa;
+  --card:#ffffff;
+  --line:#dbe4ec;
+  --brand:#1f6feb;
+  --brand-d:#0d47b0;
+  --accent:#f0a53c;
+  --teal:#0f9d8f;
+  --muted:#5b6a7a;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(17,24,32,.08);
+  --shadow-h:0 14px 38px rgba(31,111,235,.18);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"HarmonyOS Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--brand-d)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.wrap{width:min(92vw,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* ---------- header ---------- */
+.site-head{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.head-in{display:flex;align-items:center;gap:1rem;padding:.75rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.06rem;letter-spacing:.2px;color:var(--ink)}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;flex:none;
+  background:linear-gradient(135deg,var(--brand),var(--teal));
+  color:#fff;display:grid;place-items:center;font-size:.78rem;font-weight:800;
+  box-shadow:0 4px 12px rgba(31,111,235,.35)
+}
+.logo span.t{white-space:nowrap}
+.nav{margin-left:auto}
+.nav ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0}
+.nav a{
+  display:block;padding:.5rem .8rem;border-radius:9px;color:var(--ink-2);
+  font-size:.94rem;font-weight:600;transition:background .2s,color .2s
+}
+.nav a:hover{background:#eaf1fb;color:var(--brand-d)}
+.search{display:flex;align-items:center;gap:.4rem;background:#eef3f8;border:1px solid var(--line);border-radius:10px;padding:.3rem .5rem}
+.search input{border:0;background:transparent;font:inherit;font-size:.9rem;width:9rem;color:var(--ink);outline:none}
+.search button{border:0;background:var(--brand);color:#fff;border-radius:8px;padding:.35rem .7rem;font-size:.85rem;cursor:pointer;font-weight:600}
+.search button:hover{background:var(--brand-d)}
+.burger{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  width:42px;height:42px;cursor:pointer;padding:0;align-items:center;justify-content:center;flex:none
+}
+.burger span{display:block;width:18px;height:2px;background:var(--ink);margin:3px 0;transition:.25s}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(5px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-5px) rotate(-45deg)}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;color:#eaf1fb;overflow:hidden;
+  background:
+    linear-gradient(115deg,rgba(9,16,26,.94) 0%,rgba(15,40,74,.86) 55%,rgba(15,157,143,.62) 100%),
+    url("https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+}
+.hero-in{padding:4.5rem 0 4rem;display:grid;grid-template-columns:1.25fr .95fr;gap:2.5rem;align-items:center}
+.kicker{
+  display:inline-flex;align-items:center;gap:.45rem;font-size:.8rem;font-weight:700;
+  background:rgba(240,165,60,.16);color:#ffd398;border:1px solid rgba(240,165,60,.42);
+  padding:.28rem .7rem;border-radius:999px;letter-spacing:.4px
+}
+.hero h1{font-size:clamp(1.75rem,3.6vw,2.7rem);line-height:1.28;margin:.9rem 0 .7rem;font-weight:800}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero p{color:#c6d6e8;margin:0 0 1.4rem;font-size:1rem;max-width:34em}
+.btns{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-block;padding:.68rem 1.35rem;border-radius:11px;font-weight:700;font-size:.94rem;
+  transition:transform .18s,box-shadow .18s,background .2s;border:1px solid transparent;cursor:pointer
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,111,235,.35)}
+.btn-primary:hover{background:var(--brand-d);color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.1);color:#eaf1fb;border-color:rgba(255,255,255,.35)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);color:#fff;transform:translateY(-2px)}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.8rem;max-width:30rem}
+.hero-stats div{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.18);border-radius:12px;padding:.7rem .8rem}
+.hero-stats b{display:block;font-size:1.35rem;color:#fff;line-height:1.2}
+.hero-stats small{color:#b9cbe0;font-size:.78rem}
+.hero-card{
+  background:rgba(255,255,255,.96);border-radius:var(--radius);padding:1rem;color:var(--ink);
+  box-shadow:0 20px 50px rgba(6,15,30,.35);border:1px solid rgba(255,255,255,.6)
+}
+.hero-card figure{margin:0;border-radius:10px;overflow:hidden}
+.hero-card img{aspect-ratio:16/10;object-fit:cover;border-radius:10px}
+.hero-card figcaption{font-size:.82rem;color:var(--muted);margin-top:.6rem;line-height:1.6}
+.hero-card h2{font-size:1.02rem;margin:.7rem 0 .25rem}
+.hero-card .tagline{font-size:.86rem;color:var(--brand-d);font-weight:700}
+
+/* ---------- sections ---------- */
+section{padding:3.4rem 0}
+.sec-head{margin-bottom:1.7rem;max-width:48rem}
+.sec-head h2{font-size:clamp(1.35rem,2.4vw,1.85rem);margin:0 0 .5rem;font-weight:800;letter-spacing:.2px}
+.sec-head h2::before{
+  content:"";display:inline-block;width:.42em;height:.42em;border-radius:4px;
+  background:var(--accent);margin-right:.5rem;transform:translateY(-.08em)
+}
+.sec-head p{color:var(--muted);margin:0;font-size:.97rem}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* filters + cards */
+.toolbar{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.3rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.4rem .95rem;font-size:.88rem;font-weight:600;cursor:pointer;transition:.2s
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-d)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(31,111,235,.28)}
+.filter-note{margin-left:auto;font-size:.85rem;color:var(--muted)}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s,border-color .22s
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow-h);border-color:#b9d3f8}
+.card figure{margin:0;position:relative;overflow:hidden}
+.card img{aspect-ratio:16/9;object-fit:cover;transition:transform .45s}
+.card:hover img{transform:scale(1.05)}
+.badge{
+  position:absolute;top:.6rem;left:.6rem;background:rgba(9,16,26,.82);color:#fff;
+  font-size:.74rem;font-weight:700;padding:.2rem .55rem;border-radius:6px;letter-spacing:.3px
+}
+.card-body{padding:.9rem 1rem 1rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.card-body h3{margin:0;font-size:1.02rem;line-height:1.45}
+.card-body p{margin:0;font-size:.88rem;color:var(--muted)}
+.meta{display:flex;gap:.5rem;flex-wrap:wrap;font-size:.78rem;color:#7b8a9a}
+.meta span{background:#eef3f8;border-radius:6px;padding:.1rem .45rem}
+.card-actions{display:flex;gap:.5rem;margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line);flex-wrap:wrap}
+.mini{
+  border:1px solid var(--line);background:#fff;border-radius:9px;padding:.34rem .7rem;
+  font-size:.82rem;font-weight:600;color:var(--ink-2);cursor:pointer;display:inline-flex;align-items:center;gap:.3rem;
+  transition:.2s
+}
+.mini:hover{border-color:var(--brand);color:var(--brand-d);background:#f3f8ff}
+.mini[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.mini.liked{background:#e8412c;border-color:#e8412c;color:#fff}
+.no-result{padding:1.6rem;text-align:center;color:var(--muted);border:1px dashed var(--line);border-radius:var(--radius);background:#fff}
+
+/* features */
+.feat-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.1rem}
+.feat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;transition:.22s}
+.feat:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.feat .ico{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;font-size:1.2rem;
+  background:linear-gradient(135deg,#e8f1ff,#d8f4f1);color:var(--brand-d);margin-bottom:.7rem
+}
+.feat h3{font-size:1rem;margin:0 0 .35rem}
+.feat p{margin:0;font-size:.9rem;color:var(--muted)}
+
+/* article / guide */
+.guide{display:grid;grid-template-columns:1.35fr .85fr;gap:1.6rem;align-items:start}
+.prose{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem}
+.prose h3{font-size:1.08rem;margin:1.4rem 0 .5rem}
+.prose h3:first-child{margin-top:0}
+.prose p{margin:0 0 .9rem;font-size:.96rem;color:#2c3a48}
+.prose ul{margin:.4rem 0 1rem;padding-left:1.2rem;color:#2c3a48;font-size:.95rem}
+.prose li{margin:.35rem 0}
+.side{display:flex;flex-direction:column;gap:1rem}
+.side-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem}
+.side-card h3{margin:0 0 .6rem;font-size:.98rem}
+.side-card ol{margin:0;padding-left:1.15rem;font-size:.9rem;color:#33424f}
+.side-card li{margin:.45rem 0}
+.quote{background:linear-gradient(135deg,#eef4ff,#e6f7f5);border-left:4px solid var(--brand);border-radius:10px;padding:.9rem 1rem;font-size:.93rem;color:#1d3a5c}
+
+/* FAQ */
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden
+}
+.faq summary{
+  cursor:pointer;list-style:none;padding:.95rem 1.1rem;font-weight:700;font-size:.97rem;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;transition:background .2s
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--brand);font-weight:800;font-size:1.15rem;transition:.2s}
+.faq details[open] summary::after{content:"−"}
+.faq summary:hover{background:#f4f8ff}
+.faq .a{padding:0 1.1rem 1rem;color:var(--muted);font-size:.93rem}
+
+/* comments */
+.comments{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1rem}
+.cmt{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem}
+.cmt p{margin:.5rem 0 0;font-size:.9rem;color:#33424f}
+.cmt .who{display:flex;align-items:center;gap:.6rem}
+.cmt .av{width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--teal));color:#fff;display:grid;place-items:center;font-weight:700;font-size:.85rem;flex:none}
+.cmt strong{font-size:.92rem}
+.cmt small{color:var(--muted);font-size:.78rem}
+
+/* CTA band */
+.band{
+  background:linear-gradient(115deg,var(--ink),#15325c 70%,#0f9d8f);
+  color:#e9f1fa;border-radius:18px;padding:2.2rem;display:grid;
+  grid-template-columns:1.3fr .7fr;gap:1.6rem;align-items:center
+}
+.band h2{margin:0 0 .6rem;font-size:clamp(1.3rem,2.3vw,1.7rem)}
+.band p{margin:0 0 1.1rem;color:#c3d5e8;font-size:.95rem}
+.band .btns .btn-ghost{border-color:rgba(255,255,255,.4)}
+
+/* footer */
+.site-foot{background:var(--ink);color:#b8c8d8;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.foot-grid h3{color:#fff;font-size:.96rem;margin:0 0 .7rem}
+.foot-grid ul{list-style:none;margin:0;padding:0;font-size:.89rem}
+.foot-grid li{margin:.4rem 0}
+.foot-grid a{color:#b8c8d8}
+.foot-grid a:hover{color:#fff}
+.foot-bottom{border-top:1px solid #22303f;margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#8da0b3;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* toast + modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,120%);
+  background:var(--ink);color:#fff;padding:.75rem 1.2rem;border-radius:12px;
+  font-size:.9rem;box-shadow:0 12px 30px rgba(0,0,0,.3);z-index:200;opacity:0;
+  transition:transform .3s cubic-bezier(.2,.8,.2,1),opacity .3s;pointer-events:none;max-width:90vw
+}
+.toast.show{transform:translate(-50%,0);opacity:1}
+.modal{
+  position:fixed;inset:0;background:rgba(9,16,26,.62);display:none;place-items:center;z-index:150;padding:1rem
+}
+.modal.open{display:grid}
+.modal-box{
+  background:#fff;border-radius:16px;width:min(92vw,460px);padding:1.4rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.35);animation:pop .22s ease-out
+}
+@keyframes pop{from{transform:scale(.94);opacity:0}to{transform:scale(1);opacity:1}}
+.modal-box h3{margin:0 0 .4rem;font-size:1.08rem}
+.modal-box p{margin:0 0 1rem;font-size:.9rem;color:var(--muted)}
+.modal-box textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem;font:inherit;font-size:.9rem;
+  min-height:90px;resize:vertical;margin-bottom:.9rem;color:var(--ink)
+}
+.modal-actions{display:flex;justify-content:flex-end;gap:.6rem}
+.btn-sm{padding:.48rem 1rem;font-size:.88rem;border-radius:9px}
+.top-btn{
+  position:fixed;right:1.1rem;bottom:1.3rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 10px 24px rgba(31,111,235,.4);opacity:0;pointer-events:none;transition:.25s;z-index:120
+}
+.top-btn.show{opacity:1;pointer-events:auto}
+.top-btn:hover{background:var(--brand-d);transform:translateY(-3px)}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-in{grid-template-columns:1fr;padding:3.2rem 0}
+  .hero-card{max-width:560px}
+  .guide{grid-template-columns:1fr}
+  .band{grid-template-columns:1fr;padding:1.7rem}
+  .foot-grid{grid-template-columns:1fr 1fr;gap:1.4rem}
+}
+@media (max-width:768px){
+  .nav{
+    display:none;position:absolute;left:0;right:0;top:100%;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);padding:.6rem 4vw
+  }
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:.15rem}
+  .nav a{padding:.7rem .8rem}
+  .burger{display:flex}
+  .search{margin-left:auto}
+  .search input{width:6.5rem}
+  .head-in{position:relative;flex-wrap:wrap}
+  section{padding:2.4rem 0}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .prose{padding:1.1rem}
+  .band{padding:1.4rem}
+}
+@media (max-width:480px){
+  .logo .t{font-size:.95rem}
+  .search button{padding:.34rem .5rem;font-size:.8rem}
+  .search input{width:5rem}
+  .grid{grid-template-columns:1fr}
+  .comments{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"#website",
+      "name":"精品电影中文字幕",
+      "url":"https://example.com/",
+      "description":"精品电影中文字幕资源站，提供高分电影中文字幕下载、字幕组推荐与中英双语字幕解析。",
+      "inLanguage":"zh-CN",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://example.com/?q={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"Organization",
+      "@id":"#org",
+      "name":"精品电影中文字幕",
+      "url":"https://example.com/",
+      "logo":"https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=400&q=70",
+      "description":"专注精品电影中文字幕校对与整理的字幕组联盟。",
+      "foundingDate":"2015-06-18",
+      "areaServed":"CN"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {
+          "@type":"Question",
+          "name":"精品电影中文字幕和美国大片字幕有什么区别？",
+          "acceptedAnswer":{"@type":"Answer","text":"精品电影更强调叙事与镜头语言，中文字幕需要兼顾留白、语气和术语，字幕组通常会更仔细处理专有名词与时间轴。"}
+        },
+        {
+          "@type":"Question",
+          "name":"中文字幕文件应该怎么使用？",
+          "acceptedAnswer":{"@type":"Answer","text":"将字幕文件与影片放在同一目录并使用相同文件名，播放器即可自动加载中文字幕，也可手动载入并调节延迟。"}
+        },
+        {
+          "@type":"Question",
+          "name":"中英双语字幕适合哪些观众？",
+          "acceptedAnswer":{"@type":"Answer","text":"适合有一定英语基础、希望边看电影边学习表达的语言学习者，也方便对照原文判断译文的准确性。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳转到主要内容</a>
+
+<header class="site-head">
+  <div class="wrap head-in">
+    <a class="logo" href="#top" aria-label="精品电影中文字幕 首页">
+      <span class="mark" aria-hidden="true">ZM</span>
+      <span class="t">精品电影中文字幕</span>
+    </a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="mainnav" aria-label="打开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#top">首页</a></li>
+        <li><a href="#library">字幕精选</a></li>
+        <li><a href="#standards">字幕标准</a></li>
+        <li><a href="#guide">观影指南</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#voices">影迷评价</a></li>
+      </ul>
+    </nav>
+    <form class="search" role="search" id="searchForm">
+      <label class="skip" for="q">搜索字幕</label>
+      <input id="q" name="q" type="search" placeholder="搜索片名或字幕组" autocomplete="off">
+      <button type="submit">搜索</button>
+    </form>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="top">
+  <div class="wrap hero-in">
+    <div>
+      <span class="kicker">✦ 中文字幕 · 逐句校对 · 双语文案</span>
+      <h1>精品电影中文字幕，让每一句对白都<em>清晰可读</em></h1>
+      <p>我们持续整理高分剧情片、艺术电影与冷门佳作的中文字幕，涵盖简体中文与中英双语版本。每一条字幕都经过时间轴复核、术语统一与语气润色，帮助观众在观影时不被打断，真正走进影片的节奏与情绪。</p>
+      <div class="btns">
+        <a class="btn btn-primary" href="#library">浏览字幕精选</a>
+        <a class="btn btn-ghost" href="#guide">查看匹配指南</a>
+      </div>
+      <div class="hero-stats">
+        <div><b>1,860+</b><small>部影片字幕收录</small></div>
+        <div><b>42</b><small>合作字幕组与译者</small></div>
+        <div><b>98.6%</b><small>时间轴一次通过率</small></div>
+      </div>
+    </div>
+    <div class="hero-card">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=900&q=70" alt="影院银幕上正在放映的精品电影画面，前景观众专注观影" loading="lazy" width="900" height="562">
+        <figcaption>每一条中文字幕都对齐画面节奏，保留原声停顿与情绪起伏。</figcaption>
+      </figure>
+      <h2>本周编辑推荐</h2>
+      <span class="tagline">《雾中长夜》中英双语字幕 · 修订第 3 版</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ LIBRARY ============ -->
+<section id="library">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>字幕精选库</h2>
+      <p>按片型与语言版本筛选你需要的精品电影中文字幕。支持搜索片名、导演或字幕组，结果随输入实时刷新。</p>
+    </div>
+
+    <div class="toolbar" role="group" aria-label="字幕筛选">
+      <button class="chip" type="button" data-filter="all" aria-pressed="true">全部</button>
+      <button class="chip" type="button" data-filter="双语" aria-pressed="false">中英双语</button>
+      <button class="chip" type="button" data-filter="剧情" aria-pressed="false">剧情片</button>
+      <button class="chip" type="button" data-filter="艺术" aria-pressed="false">艺术电影</button>
+      <button class="chip" type="button" data-filter="经典" aria-pressed="false">经典修复</button>
+      <span class="filter-note" id="filterNote" aria-live="polite">共 9 条结果</span>
+    </div>
+
+    <div class="grid" id="cardGrid">
+      <article class="card" data-tags="双语 剧情">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=800&q=70" alt="《雾中长夜》中文字幕海报：雨夜街道与暖色路灯" loading="lazy" width="800" height="450">
+          <span class="badge">双语字幕</span>
+        </figure>
+        <div class="card-body">
+          <h3>雾中长夜</h3>
+          <p>雨夜叙事片的代表作，对白稀疏但语义密度高，中文字幕重点保留留白处的情绪余韵。</p>
+          <div class="meta"><span>剧情</span><span>第3版</span><span>简体中文</span></div>
+          <div class="card-actions">
+            <button class="mini like" type="button"><span aria-hidden="true">♥</span> <span class="n">128</span></button>
+            <button class="mini fav" type="button" aria-pressed="false">收藏</button>
+            <button class="mini copy" type="button">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="剧情 艺术">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=70" alt="《静默节气》电影字幕剧照：城市黄昏与钟楼剪影" loading="lazy" width="800" height="450">
+          <span class="badge">艺术电影</span>
+        </figure>
+        <div class="card-body">
+          <h3>静默节气</h3>
+          <p>以二十四节气为章节结构的实验叙事，字幕梳理了节气术语的统一译法，便于理解时间线索。</p>
+          <div class="meta"><span>艺术</span><span>术语表</span><span>简体中文</span></div>
+          <div class="card-actions">
+            <button class="mini like" type="button"><span aria-hidden="true">♥</span> <span class="n">96</span></button>
+            <button class="mini fav" type="button" aria-pressed="false">收藏</button>
+            <button class="mini copy" type="button">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="双语 剧情">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="《白色站台》中文字幕画面：清晨列车站台与晨雾" loading="lazy" width="800" height="450">
+          <span class="badge">双语字幕</span>
+        </figure>
+        <div class="card-body">
+          <h3>白色站台</h3>
+          <p>双线结构的长镜头电影，中英双语字幕对照标注了时态变化，方便对照原声理解回忆片段。</p>
+          <div class="meta"><span>剧情</span><span>时间轴校对</span><span>中英双语</span></div>
+          <div class="card-actions">
+            <button class="mini like" type="button"><span aria-hidden="true">♥</span> <span class="n">154</span></button>
+            <button class="mini fav" type="button" aria-pressed="false">收藏</button>
+            <button class="mini copy" type="button">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="经典 剧情">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=800&q=70" alt="《雨季剧场》经典修复版字幕剧照：老式影院放映机" loading="lazy" width="800" height="450">
+          <span class="badge">经典修复</span>
+        </figure>
+        <div class="card-body">
+          <h3>雨季剧场</h3>
+          <p>修复版画质提升后重新校订字幕，修正了旧版中十余处误译与断句，对白更贴近人物身份。</p>
+          <div class="meta"><span>经典</span><span>修订高频</span><span>简体中文</span></div>
+          <div class="card-actions">
+            <button class="mini like" type="button"><span aria-hidden="true">♥</span> <span class="n">207</span></button>
+            <button class="mini fav" type="button" aria-pressed="false">收藏</button>
+            <button class="mini copy" type="button">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="艺术 双语">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1594909122845-11baa439b7bf?auto=format&fit=crop&w=800&q=70" alt="《海面玻璃》艺术电影中文字幕剧照：海面反光与剪影人物" loading="lazy" width="800" height="450">
+          <span class="badge">中英双语</span>
+        </figure>
+        <div class="card-body">
+          <h3>海面玻璃</h3>
+          <p>大量画外音与诗性旁白，字幕组在中文版中加入标点层级，区分独白与对白两种语速。</p>
+          <div class="meta"><span>艺术</span><span>旁白处理</span><span>中英双语</span></div>
+          <div class="card-actions">
+            <button class="mini like" type="button"><span aria-hidden="true">♥</span> <span class="n">83</span></button>
+            <button class="mini fav" type="button" aria-pressed="false">收藏</button>
+            <button class="mini copy" type="button">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="经典 艺术">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1626814026160-2237a95fc5a0?auto=format&fit=crop&w=800&q=70" alt="《纸上钟声》修复版中文字幕剧照：旧照片与胶片卷" loading="lazy" width="800" height="450">
+          <span class="badge">经典修复</span>
+        </figure>
+        <div class="card-body">
+          <h3>纸上钟声</h3>
+          <p>以书信串联的家族史影片，字幕对时代称谓做了注释，帮助观众理解人物关系的层层递进。</p>
+          <div class="meta"><span>经典</span><span>名词注释</span><span>简体中文</span></div>
+          <div class="card-actions">
+            <button class="mini like" type="button"><span aria-hidden="true">♥</span> <span class="n">71</span></button>
+            <button class="mini fav" type="button" aria-pressed="false">收藏</button>
+            <button class="mini copy" type="button">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="剧情">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1595769816263-9b910be24d5f?auto=format&fit=crop&w=800&q=70" alt="《午夜剪辑室》剧情片中文字幕剧照：暗调工作台与台灯" loading="lazy" width="800" height="450">
+          <span class="badge">简体中文</span>
+        </figure>
+        <div class="card-body">
+          <h3>午夜剪辑室</h3>
+          <p>行业题材中术语密集，字幕组准备了专业词汇对照表，让剪辑、调色等环节的对话更易理解。</p>
+          <div class="meta"><span>剧情</span><span>行业术语</span><span>简体中文</span></div>
+          <div class="card-actions">
+            <button class="mini like" type="button"><span aria-hidden="true">♥</span> <span class="n">64</span></button>
+            <button class="mini fav" type="button" aria-pressed="false">收藏</button>
+            <button class="mini copy" type="button">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="双语 经典">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1585647347384-2593bc35786b?auto=format&fit=crop&w=800&q=70" alt="《岸边来信》中文字幕画面：河边长椅与黄昏光线" loading="lazy" width="800" height="450">
+          <span class="badge">中英双语</span>
+        </figure>
+        <div class="card-body">
+          <h3>岸边来信</h3>
+          <p>慢节奏对白电影，字幕控制每行字数并延长停留时间，避免观众在长句中丢失信息。</p>
+          <div class="meta"><span>经典</span><span>阅读节奏</span><span>中英双语</span></div>
+          <div class="card-actions">
+            <button class="mini like" type="button"><span aria-hidden="true">♥</span> <span class="n">119</span></button>
+            <button class="mini fav" type="button" aria-pressed="false">收藏</button>
+            <button class="mini copy" type="button">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="艺术">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1574267432553-4b4628081c31?auto=format&fit=crop&w=800&q=70" alt="《空白画框》艺术电影中文字幕剧照：展厅与光影" loading="lazy" width="800" height="450">
+          <span class="badge">艺术电影</span>
+        </figure>
+        <div class="card-body">
+          <h3>空白画框</h3>
+          <p>美术馆场景中的长段争论，字幕通过分句与换行控制阅读负担，保留辩论的锋利感。</p>
+          <div class="meta"><span>艺术</span><span>分句优化</span><span>简体中文</span></div>
+          <div class="card-actions">
+            <button class="mini like" type="button"><span aria-hidden="true">♥</span> <span class="n">52</span></button>
+            <button class="mini fav" type="button" aria-pressed="false">收藏</button>
+            <button class="mini copy" type="button">复制链接</button>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <p class="no-result" id="noResult" hidden>没有找到匹配的字幕条目，请更换关键词，或尝试“双语”“经典”“艺术”等筛选条件。</p>
+  </div>
+</section>
+
+<!-- ============ STANDARDS ============ -->
+<section class="alt" id="standards">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>我们如何打磨一条中文字幕</h2>
+      <p>精品电影中文字幕的价值不在数量，而在准确、可读与不打扰。每一条字幕上线前都要经过以下四道工序。</p>
+    </div>
+    <div class="feat-grid">
+      <div class="feat">
+        <div class="ico" aria-hidden="true">◐</div>
+        <h3>听译与初稿</h3>
+        <p>译者先完整观看两遍影片，标记语气、停顿与画外音，再逐句完成初稿，避免把台词当成孤立文本翻译。</p>
+      </div>
+      <div class="feat">
+        <div class="ico" aria-hidden="true">◎</div>
+        <h3>时间轴复核</h3>
+        <p>校对员逐帧确认入点与出点，处理画面切换造成的字幕跳变，保证字幕不会压住关键视觉信息。</p>
+      </div>
+      <div class="feat">
+        <div class="ico" aria-hidden="true">✎</div>
+        <h3>术语与称谓统一</h3>
+        <p>同一部影片内的人名、机构名与专业词汇建立对照表，跨版本修订时沿用，避免前后译法不一致。</p>
+      </div>
+      <div class="feat">
+        <div class="ico" aria-hidden="true">✓</div>
+        <h3>阅读节奏测试</h3>
+        <p>以正常语速通读整片，检查单行字数与停留时长，必要时压缩修饰语，让观众来得及读完又不错过情绪。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ GUIDE ============ -->
+<section id="guide">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>精品电影中文字幕观影指南</h2>
+      <p>选字幕、加载字幕、调节字幕——三个环节决定了你的观影体验。下面把常见做法整理成可查的操作说明。</p>
+    </div>
+
+    <div class="guide">
+      <div class="prose">
+        <h3>一、先看电影类型，再选字幕版本</h3>
+        <p>对白密集的庭审片、辩论片，单行字数必须压缩，否则字幕会在观众眼前一闪而过；而以环境声和长镜头为主的精品电影，字幕的节奏应当更慢，让画面有呼吸空间。我们为前者提供“紧凑版”中文字幕，为后者提供“舒缓版”，两种版本来自同一份译文，只是在分行与停留时间上做了不同取舍。</p>
+        <p>如果你同时想练英语，建议选择中英双语字幕；如果只求沉浸观影，单语简体中文更干净。艺术电影常含隐喻性对白，双语对照能帮助确认语义边界，但也会分散注意力，这两种需求很难兼得，可以按影片分次观看。</p>
+
+        <h3>二、字幕文件的加载与匹配</h3>
+        <ul>
+          <li><strong>同目录同名法：</strong>把字幕文件与影片文件放在同一个文件夹，文件名保持一致，主流播放器会自动加载中文字幕。</li>
+          <li><strong>手动载入法：</strong>播放时右键选择“字幕—载入字幕”，适合已有多版本字幕需要切换的场景。</li>
+          <li><strong>延迟微调：</strong>字幕比画面早出现或晚出现时，用播放器的字幕延迟功能以 100 毫秒为单位微调即可。</li>
+          <li><strong>编码问题：</strong>若出现乱码，将字幕编码切换为 UTF-8 或 GB18030，通常可以恢复正常显示。</li>
+        </ul>
+
+        <h3>三、避免常见的中文字幕阅读误区</h3>
+        <p>不少观众误以为字幕越大越好。实际上，字号过大容易遮挡画面下缘的构图信息，反而降低精品电影的画面完整度。把字号控制在中等、关闭描边阴影的强对比样式，通常更耐看。另一个常见问题是追求“逐字对应”，中文与原文语序不同，硬对硬只会让句子拗口；好的中文字幕会先保证句意自然，再照顾形式上的对照。</p>
+        <p>字幕组在翻译方言、俚语和双关时，往往需要在“直译”与“意译”之间做判断。遇到明显无法在中文里复现的文字游戏，业内常见处理是以注释或委婉替换的方式解决，而不是强行造词，这样观众至少能明白对话的意图。</p>
+
+        <h3>四、如何判断一条字幕是否可靠</h3>
+        <p>看三点：人名译法是否前后一致，长句是否被合理断开，语气词是否贴合人物年龄与身份。如果一条精品电影中文字幕在这些细节上反复失误，多半是机器直译加简单替换的结果，观看体验会在中段明显下降。反之，一份可靠的译稿往往有版本号与修订说明，这也是我们坚持为每条字幕标注修订次数与校对时间的原因。</p>
+        <div class="quote">小提示：看片前先浏览字幕文件的版本信息与译者说明，通常能提前判断字幕质量，也能避开版本错了、时间轴整片偏后的尴尬。</div>
+      </div>
+
+      <aside class="side" aria-label="观影推荐">
+        <div class="side-card">
+          <h3>本周观影顺序建议</h3>
+          <ol>
+            <li>《雾中长夜》——以对白稀疏的影片热身</li>
+            <li>《白色站台》——双线结构，注意时间标记</li>
+            <li>《海面玻璃》——旁白密集，建议双语对照</li>
+            <li>《雨季剧场》——经典修复版，看旧译如何被改写</li>
+          </ol>
+        </div>
+        <div class="side-card">
+          <h3>字幕参数速查</h3>
+          <p style="margin:0;font-size:.9rem;color:var(--muted)">单行不超过 16 个汉字；停留至少 1.2 秒；每行最多 25 个英文字符；双语版本英文置上、中文置下，行距保持一致。</p>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="alt" id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>常见问答</h2>
+      <p>关于精品电影中文字幕的高频疑问，点击标题即可展开答案。</p>
+    </div>
+    <div class="faq">
+      <details open>
+        <summary>精品电影中文字幕与普通商业片字幕有什么区别？</summary>
+        <div class="a">精品电影的叙事更依赖留白与镜头语言，对白常常承担情绪交代的作用。因此中文字幕除了要准确，还要照顾停顿与语气，字幕组通常会增加校对轮次，并对专有名词建立术语表。</div>
+      </details>
+      <details>
+        <summary>中文字幕文件应该怎么使用？</summary>
+        <div class="a">把字幕文件与影片置于同一目录并保持文件名相同，播放器一般会自动加载。若未自动匹配，可在字幕菜单中选择手动载入，再根据画面微调字幕延迟，常见延迟单位为 100 毫秒。</div>
+      </details>
+      <details>
+        <summary>中英双语字幕适合哪些观众？</summary>
+        <div class="a">适合有一定英语基础、希望在看片过程中积累表达的学习者，也适合想对照原文判断译文准确度的资深影迷。若只追求沉浸观影，单语简体中文通常更清爽。</div>
+      </details>
+      <details>
+        <summary>为什么同一条字幕会有多个修订版本？</summary>
+        <div class="a">影片上线后，字幕组会持续收集观众反馈，针对误译、断句和术语不统一进行修订。我们会保留版本号与修订说明，方便你判断是否需要更新，也便于对比旧版译文的变化。</div>
+      </details>
+      <details>
+        <summary>字幕出现乱码或时间轴整体偏移怎么办？</summary>
+        <div class="a">乱码多数是编码不一致导致，把字幕编码切换为 UTF-8 或 GB18030 基本可以解决。时间轴整体偏移属于帧率或片源版本差异，使用播放器的字幕延迟或提前功能统一调整即可。</div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ VOICES ============ -->
+<section id="voices">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>影迷怎么说</h2>
+      <p>来自长期观众的反馈，关于字幕清晰度、阅读节奏与双语对照的真实评价。</p>
+    </div>
+    <div class="comments">
+      <div class="cmt">
+        <div class="who"><span class="av" aria-hidden="true">林</span><div><strong>林间影客</strong><br><small>观影 8 年</small></div></div>
+        <p>《雾中长夜》的中文字幕把停顿处理得很细，长镜头那句独白没有硬塞成一行，看完不会觉得累。</p>
+      </div>
+      <div class="cmt">
+        <div class="who"><span class="av" aria-hidden="true">周</span><div><strong>周末档期</strong><br><small>字幕学习者</small></div></div>
+        <p>中英双语对照对学表达帮助很大，尤其是术语表统一之后，同一部片里不会再出现两种译法。</p>
+      </div>
+      <div class="cmt">
+        <div class="who"><span class="av" aria-hidden="true">沈</span><div><strong>沈默的银幕</strong><br><small>深度影评人</small></div></div>
+        <p>版本号和修订说明写得清楚，这是我最看重的一点，能直接看出字幕组有没有下功夫校对时间轴。</p>
+      </div>
+      <div class="cmt">
+        <div class="who"><span class="av" aria-hidden="true">何</span><div><strong>何处不观影</strong><br><small>艺术电影爱好者</small></div></div>
+        <p>艺术电影最怕字幕抢戏，这里的字体和分行都很克制，画面底部的构图不会被挡住。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA BAND ============ -->
+<section>
+  <div class="wrap">
+    <div class="band">
+      <div>
+        <h2>订阅读幕更新，第一时间获取新校订字幕</h2>
+        <p>每逢新片上线或字幕完成重大修订，我们会整理成每周简报发出，包含版本变更、术语调整与观影建议，不做无关推送。</p>
+        <div class="btns">
+          <button class="btn btn-primary" id="openSub" type="button">获取更新方式</button>
+          <button class="btn btn-ghost" id="openReport" type="button">反馈字幕问题</button>
+        </div>
+      </div>
+      <div class="hero-stats" style="margin:0;max-width:none;grid-template-columns:1fr 1fr">
+        <div><b>每周</b><small>一次简报推送</small></div>
+        <div><b>0</b><small>商业广告插入</small></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>精品电影中文字幕</h3>
+        <p style="font-size:.89rem;margin:0">专注高分剧情片与艺术电影的中文字幕校对、整理与版本管理，为中文字幕爱好者提供可查证、可复用的译文资料。</p>
+      </div>
+      <div>
+        <h3>内容栏目</h3>
+        <ul>
+          <li><a href="#library">字幕精选库</a></li>
+          <li><a href="#standards">字幕标准</a></li>
+          <li><a href="#guide">观影指南</a></li>
+          <li><a href="#voices">影迷评价</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门关键词</h3>
+        <ul>
+          <li><a href="#library">中文字幕下载</a></li>
+          <li><a href="#library">中英双语字幕</a></li>
+          <li><a href="#standards">字幕组推荐</a></li>
+          <li><a href="#guide">高清电影字幕</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>帮助</h3>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#guide">时间轴调整</a></li>
+          <li><a href="#faq">编码乱码处理</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 精品电影中文字幕 · 保留所有权利</span>
+      <span>内容常用于字幕研究与观影学习，请支持正版影片</span>
+    </div>
+  </div>
+</footer>
+
+<button class="top-btn" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+  <div class="modal-box">
+    <h3 id="modalTitle">标题</h3>
+    <p id="modalText">说明文字</p>
+    <textarea id="modalInput" placeholder="请填写你的说明（选填）"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-sm" style="background:#eef3f8;color:#22303f" id="modalCancel" type="button">关闭</button>
+      <button class="btn btn-primary btn-sm" id="modalOk" type="button">提交</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---- 移动端导航折叠 ---- */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainnav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.setAttribute('aria-label', open ? '收起导航菜单' : '打开导航菜单');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && nav.classList.contains('open')){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---- 标签筛选 + 搜索过滤 ---- */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var note = document.getElementById('filterNote');
+  var noResult = document.getElementById('noResult');
+  var qInput = document.getElementById('q');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = (qInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var text = card.textContent.toLowerCase() + ' ' + tags.toLowerCase();
+      var okTag = activeFilter === 'all' || tags.indexOf(activeFilter) > -1;
+      var okKw = !kw || text.indexOf(kw) > -1;
+      var show = okTag && okKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    note.textContent = '共 ' + visible + ' 条结果';
+    noResult.hidden = visible !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  qInput.addEventListener('input', applyFilter);
+  document.getElementById('searchForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    applyFilter();
+    var visible = cards.filter(function(c){ return c.style.display !== 'none'; }).length;
+    showToast(visible ? ('已筛选出 ' + visible + ' 条相关中文字幕') : '未找到相关字幕，试试更短的关键词');
+    if(visible) document.getElementById('library').scrollIntoView({behavior:'smooth'});
+  });
+
+  /* ---- 点赞 ---- */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var n = btn.querySelector('.n');
+      var count = parseInt(n.textContent, 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      n.textContent = liked ? count + 1 : Math.max(0, count - 1);
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    });
+  });
+
+  /* ---- 收藏切换 ---- */
+  document.querySelectorAll('.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      btn.textContent = on ? '收藏' : '已收藏 ★';
+      showToast(on ? '已取消收藏该条目' : '已加入你的字幕收藏');
+    });
+  });
+
+  /* ---- 复制链接 Toast ---- */
+  document.querySelectorAll('.copy').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var card = btn.closest('.card');
+      var title = card.querySelector('h3').textContent;
+      var link = location.origin + location.pathname + '#library';
+      var done = function(){ showToast('已复制《' + title + '》字幕链接'); };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(done).catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+      }else{
+        var ta = document.createElement('textarea');
+        ta.value = link; document.body.appendChild(ta); ta.select();
+        try{ document.execCommand('copy'); done(); }catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  /* ---- 回到顶部 ---- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---- 弹窗：订阅 / 反馈 ---- */
+  var modal = document.getElementById('modal');
+  var mTitle = document.getElementById('modalTitle');
+  var mText = document.getElementById('modalText');
+  var mInput = document.getElementById('modalInput');
+  var mOk = document.getElementById('modalOk');
+  var lastFocus = null;
+
+  function openModal(title, text, placeholder, okLabel){
+    lastFocus = document.activeElement;
+    mTitle.textContent = title;
+    mText.textContent = text;
+    mInput.placeholder = placeholder;
+    mInput.value = '';
+    mOk.textContent = okLabel;
+    modal.classList.add('open');
+    modal.hidden = false;
+    mInput.focus();
+  }
+  function closeModal(){
+    modal.classList.remove('open');
+    modal.hidden = true;
+    if(lastFocus) lastFocus.focus();
+  }
+  document.getElementById('openSub').addEventListener('click', function(){
+    openModal('获取更新方式', '留下你希望接收更新的方式说明，我们会在每周简报中附上最新校订版本信息。', '例如：邮箱或偏好的接收渠道', '确认提交');
+  });
+  document.getElementById('openReport').addEventListener('click', function(){
+    openModal('反馈字幕问题', '发现误译、断句或时间轴偏移？请尽量写明片名、时间点与具体表现，便于我们复核。', '例如：《白色站台》02:14 处断句错误', '提交反馈');
+  });
+  document.getElementById('modalCancel').addEventListener('click', closeModal);
+  mOk.addEventListener('click', function(){
+    var val = mInput.value.trim();
+    closeModal();
+    showToast(val ? '已收到，感谢你的反馈' : '已提交，内容为空将按默认处理');
+  });
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && modal.classList.contains('open')) closeModal(); });
+
+  /* ---- 初始化 ---- */
+  applyFilter();
+})();
+</script>
+</body>
+</html>
